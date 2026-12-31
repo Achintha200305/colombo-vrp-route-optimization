@@ -1,0 +1,17 @@
+Location_ID,Name,Latitude,Longitude,Demand_kg
+Depot, Main Warehouse,6.9388,79.8542,0
+Loc_1,Kollupitiya,6.9102,79.8520,12
+Loc_2,Bambalapitiya,6.8906,79.8569,8
+Loc_3,Wellawatte,6.8741,79.8605,15
+Loc_4,Dehiwala,6.8511,79.8659,20
+Loc_5,Mount Lavinia,6.8301,79.8653,10
+Loc_6,Borella,6.9147,79.8779,18
+Loc_7,Rajagiriya,6.9089,79.8946,14
+Loc_8,Battaramulla,6.8980,79.9182,25
+Loc_9,Nugegoda,6.8649,79.8997,16
+Loc_10,Maharagama,6.8480,79.9265,22
+Loc_11,Kotte,6.8905,79.9015,11
+Loc_12,Kiribathgoda,6.9791,79.9285,19
+Loc_13,Wattala,6.9896,79.8906,13
+Loc_14,Kelaniya,6.9553,79.9220,17
+Loc_15,Narahenpita,6.8926,79.8759,9
