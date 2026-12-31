@@ -19,7 +19,7 @@ A Pure Python implementation of the **Vehicle Routing Problem (VRP)** using the 
 
 ## Files
 - `colombo_deliveries.csv` — Location coordinates and demand dataset
-- colombo_vrp_optimization`.ipynb` — Jupyter Notebook with the VRP algorithm and Matplotlib visualization
+- - `colombo_vrp_optimization.ipynb` — Jupyter Notebook with the VRP algorithm and Matplotlib visualization — Jupyter Notebook with the VRP algorithm and Matplotlib visualization
 - `vrp_routes.png` — Final route map
 
 ## How to Run
