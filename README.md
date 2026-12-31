@@ -1,4 +1,4 @@
-<img width="359" height="202" alt="image" src="https://github.com/user-attachments/assets/c3376e5e-71d6-43e5-bf2c-8062ccf7edf0" /># Colombo Delivery Route Optimization (VRP)
+# Colombo Delivery Route Optimization (VRP)
 
 A Pure Python implementation of the **Vehicle Routing Problem (VRP)** using the **Nearest Neighbor Heuristic** to optimize last-mile delivery routes across Colombo, Sri Lanka.
 
@@ -19,7 +19,7 @@ A Pure Python implementation of the **Vehicle Routing Problem (VRP)** using the 
 
 ## Files
 - `colombo_deliveries.csv` — Location coordinates and demand dataset
-- - `colombo_vrp_optimization.ipynb` — Jupyter Notebook with the VRP algorithm and Matplotlib visualization — Jupyter Notebook with the VRP algorithm and Matplotlib visualization
+- `colombo_vrp_optimization.ipynb` — Jupyter Notebook with the VRP algorithm and Matplotlib visualization
 - `vrp_routes.png` — Final route map
 
 ## How to Run
